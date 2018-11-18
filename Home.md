@@ -1,3 +1,3 @@
 # Üdv a Home Assistant magyar wiki oldalán!
 
-# 1. telepítés menete
+# 1. [A Home Assistant telepítése](A-Home-Assistant-telepítése)
