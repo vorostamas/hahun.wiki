@@ -12,6 +12,9 @@
     1. Válaszd ki a letöltött image-t
     2. Válaszd ki az SD kártyát
     3. Kattints a Flash gombra.
+
+![Az Etcher használata](https://lh3.googleusercontent.com/1IUWWOjvfnKWmnP0cPLNcx6T1K2x5350QfgZaFD_JcS6-IFbSLVIZOWXK0aimpBBkk2yxXqTG92i1jg-c25e=w1300-h666-rw)
+
 3. Távolísd el az SD kártyát és tedd be a Raspberrybe.
 4. Csatlakoztasd az internet kábelt a Raspberryhez 
 5. Csatlakoztasd a tápegységet a Raspberryhez. (A zöld led villogni kezd)
