@@ -1,6 +1,8 @@
 # Üdv a Home Assistant magyar wiki oldalán!
 
-##  1. [A Home Assistant telepítése](A-Home-Assistant-telepítése)
-##  2. Konfiguráció és eszlözök hozzáadása
-##  3. Automatizációk
+## 1. [A Home Assistant telepítése](A-Home-Assistant-telepítése)
+## 2. Autodiscovery
+## 3. Konfigurációs fájl elérése
+## 4. Eszközök hozzáadása
+## 5. Automatizációk
 
