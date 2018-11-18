@@ -1,1 +1,3 @@
-Welcome to the hahun wiki!
+# Üdv a Home Assistant magyar wiki oldalán!
+
+# 1. telepítés menete
