@@ -4,5 +4,6 @@
 ## 2. Autodiscovery
 ## 3. Konfigurációs fájl elérése
 ## 4. Eszközök hozzáadása
-## 5. Automatizációk
+## 5. Távoli elérés beállítása
+## 6. Automatizációk
 
