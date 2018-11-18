@@ -13,7 +13,7 @@
     2. Válaszd ki az SD kártyát
     3. Kattints a Flash gombra.
 
-![Az Etcher használata](https://lh3.googleusercontent.com/1IUWWOjvfnKWmnP0cPLNcx6T1K2x5350QfgZaFD_JcS6-IFbSLVIZOWXK0aimpBBkk2yxXqTG92i1jg-c25e=w1300-h666-rw)
+<img src="https://lh3.googleusercontent.com/1IUWWOjvfnKWmnP0cPLNcx6T1K2x5350QfgZaFD_JcS6-IFbSLVIZOWXK0aimpBBkk2yxXqTG92i1jg-c25e=w1300-h666-rw" width="55%" alt="Az Etcher használata">
 
 3. Távolísd el az SD kártyát és tedd be a Raspberrybe.
 4. Csatlakoztasd az internet kábelt a Raspberryhez 
