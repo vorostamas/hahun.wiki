@@ -18,3 +18,7 @@
 6. Várj pár percet, majd nyisd meg a számítógép böngészőjébe írd be: http://hassio.local:8123
 7. Várj kb 20 percet amíg telepít (Közben célszerű fix IP címet beállítani a Raspberrynek a routerben.)
 
+***
+
+## Hibakezelés
+Ha valami nem sikerült, és újra szeretnéd írni az SD kártyát, előtte formáznod kell. A Windowsos beépített formázás nem jó, használd az [SD formatter](https://www.sdcard.org/downloads/formatter_4/eula_windows/index.html) programot, vagy egy Androidos telefont.
