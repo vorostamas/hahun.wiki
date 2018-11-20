@@ -6,7 +6,7 @@ Ezért a funkcióért a `discovery` komponens felel, ami alapértelmezetten be v
 
 ## Példa konfiguráció:
 `configuration.yaml`:
-```
+```yaml
 discovery:
   ignore:
     - sonos
